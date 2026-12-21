@@ -3,7 +3,7 @@
 
 package:
   name: r-rathena
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 397534a8045dcce36c18689b1b3241a9c9adfcb8d26c61da7afccd402664edcf
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
